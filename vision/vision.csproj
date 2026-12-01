@@ -1,0 +1,820 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisLogFile>bin\Debug\vision.exe.CodeAnalysisLog.xml</CodeAnalysisLogFile>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRuleSetDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\\Rule Sets</CodeAnalysisRuleSetDirectories>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisRuleDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\FxCop\\Rules</CodeAnalysisRuleDirectories>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisLogFile>bin\Release\vision.exe.CodeAnalysisLog.xml</CodeAnalysisLogFile>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRuleSetDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\\Rule Sets</CodeAnalysisRuleSetDirectories>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisRuleDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\FxCop\\Rules</CodeAnalysisRuleDirectories>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <CodeAnalysisLogFile>bin\Debug\vision.exe.CodeAnalysisLog.xml</CodeAnalysisLogFile>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRuleSetDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\\Rule Sets</CodeAnalysisRuleSetDirectories>
+    <CodeAnalysisIgnoreBuiltInRuleSets>true</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisRuleDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\FxCop\\Rules</CodeAnalysisRuleDirectories>
+    <CodeAnalysisIgnoreBuiltInRules>true</CodeAnalysisIgnoreBuiltInRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <CodeAnalysisLogFile>bin\Release\vision.exe.CodeAnalysisLog.xml</CodeAnalysisLogFile>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRuleSetDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\\Rule Sets</CodeAnalysisRuleSetDirectories>
+    <CodeAnalysisIgnoreBuiltInRuleSets>false</CodeAnalysisIgnoreBuiltInRuleSets>
+    <CodeAnalysisRuleDirectories>;C:\Program Files (x86)\Microsoft Visual Studio 10.0\Team Tools\Static Analysis Tools\FxCop\\Rules</CodeAnalysisRuleDirectories>
+    <CodeAnalysisIgnoreBuiltInRules>false</CodeAnalysisIgnoreBuiltInRules>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{BA21171B-242F-42AF-A448-34080A3E5DAB}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>vision</RootNamespace>
+    <AssemblyName>vision</AssemblyName>
+    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>false</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BPLic">
+      <HintPath>..\Setup\dll\BPLic.dll</HintPath>
+    </Reference>
+    <Reference Include="DevComponents.DotNetBar2, Version=12.5.0.2, Culture=neutral, PublicKeyToken=c39c3242a43eee2b, processorArchitecture=MSIL" />
+    <Reference Include="halcondotnet, Version=20.11.1.0, Culture=neutral, PublicKeyToken=4973bed59ddbf2b8, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\MVTec\HALCON-24.11-Progress-Steady\bin\dotnet35\halcondotnet.dll</HintPath>
+    </Reference>
+    <Reference Include="HslCommunication">
+      <HintPath>..\Setup\dll\HslCommunication.dll</HintPath>
+    </Reference>
+    <Reference Include="HWindow_Tool, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\MVTec\HALCON-24.11-Progress-Steady\bin\dotnet35\HWindow_Tool.dll</HintPath>
+    </Reference>
+    <Reference Include="ICSharpCode.SharpZipLib, Version=1.4.2.13, Culture=neutral, PublicKeyToken=1b03e6acf1164f73, processorArchitecture=MSIL">
+      <HintPath>..\packages\SharpZipLib.1.4.2\lib\netstandard2.0\ICSharpCode.SharpZipLib.dll</HintPath>
+    </Reference>
+    <Reference Include="LBIndustrialCtrls, Version=2.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Setup\dll\LBIndustrialCtrls.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net, Version=2.0.14.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Setup\dll\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="MultiCardCLR">
+      <HintPath>..\Setup\dll\MultiCardCLR.dll</HintPath>
+    </Reference>
+    <Reference Include="MultiCardCS">
+      <HintPath>..\Setup\dll\MultiCardCS.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="NModbus4, Version=2.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\NModbus4.2.1.0\lib\net40\NModbus4.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI, Version=2.5.6.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Setup\dll\NPOI.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OOXML, Version=2.5.6.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Setup\dll\NPOI.OOXML.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXml4Net, Version=2.5.6.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Setup\dll\NPOI.OpenXml4Net.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI.OpenXmlFormats, Version=2.5.6.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\Setup\dll\NPOI.OpenXmlFormats.dll</HintPath>
+    </Reference>
+    <Reference Include="OmronFinsTCP.Net, Version=3.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\OmronFinsTCP.Net.3.0.0.0\lib\net40\OmronFinsTCP.Net.dll</HintPath>
+    </Reference>
+    <Reference Include="OmronFinsUDP">
+      <HintPath>..\Setup\dll\OmronFinsUDP.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="RoboDkApi, Version=5.0.2.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\RoboDkApi.5.8.0\lib\net45\RoboDkApi.dll</HintPath>
+    </Reference>
+    <Reference Include="SunnyUI, Version=3.8.2.0, Culture=neutral, PublicKeyToken=27d7d2e821d97aeb, processorArchitecture=MSIL">
+      <HintPath>..\packages\SunnyUI.3.8.2\lib\net40\SunnyUI.dll</HintPath>
+    </Reference>
+    <Reference Include="SunnyUI.Common, Version=3.8.2.0, Culture=neutral, PublicKeyToken=5a271fb7ba597231, processorArchitecture=MSIL">
+      <HintPath>..\packages\SunnyUI.Common.3.8.2\lib\net40\SunnyUI.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.6.1\lib\net462\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.4.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.6.2\lib\net462\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.6.1\lib\net462\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.1.1\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.6.2\lib\net462\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Data\BPLogHepler.cs" />
+    <Compile Include="Data\CapacityData.cs" />
+    <Compile Include="Data\common_memory.cs" />
+    <Compile Include="Data\computer.cs" />
+    <Compile Include="Data\DiagnosticLogger.cs" />
+    <Compile Include="Data\Super_dog.cs" />
+    <Compile Include="Devices\IO\Ethernet_TCP_IP.cs" />
+    <Compile Include="Devices\IO\HikRobot.cs" />
+    <Compile Include="Devices\IO\http_post.cs" />
+    <Compile Include="Devices\IO\Siemens.cs" />
+    <Compile Include="Devices\MOTION\LTDMC.cs" />
+    <Compile Include="Devices\MOTION\MOP08.cs" />
+    <Compile Include="Devices\MOTION\MPC08DDLL.cs" />
+    <Compile Include="Devices\MOTION\MPC2860DLL_v2_4.cs" />
+    <Compile Include="libs\ENC7480.cs" />
+    <Compile Include="libs\IOControlSDK.cs" />
+    <Compile Include="Service\High_precision.cs" />
+    <Compile Include="Service\HImageWrapper.cs" />
+    <Compile Include="Utils\AI_Base_segmenta.cs" />
+    <Compile Include="Utils\AI_Measure.cs" />
+    <Compile Include="Utils\Character_Measure.cs" />
+    <Compile Include="Utils\motion_control.cs" />
+    <Compile Include="Utils\ROI_Control.cs" />
+    <Compile Include="View\FORM_CONFIGURE\Form_ai_train.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_ai_train.Designer.cs">
+      <DependentUpon>Form_ai_train.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_character_model.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_character_model.Designer.cs">
+      <DependentUpon>Form_character_model.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_licence.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_licence.Designer.cs">
+      <DependentUpon>Form_licence.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_set.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_set.Designer.cs">
+      <DependentUpon>Form_set.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_set_win.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_set_win.designer.cs">
+      <DependentUpon>Form_set_win.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_view_eight.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_view_eight.Designer.cs">
+      <DependentUpon>Form_view_eight.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_offset.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_offset.Designer.cs">
+      <DependentUpon>Form_offset.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_view_nine.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_view_nine.Designer.cs">
+      <DependentUpon>Form_view_nine.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_view_six.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_view_six.Designer.cs">
+      <DependentUpon>Form_view_six.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_AI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_AI.Designer.cs">
+      <DependentUpon>Form_AI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_character.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_character.Designer.cs">
+      <DependentUpon>Form_character.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_motion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_motion.Designer.cs">
+      <DependentUpon>Form_motion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_rs232_monitor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_rs232_monitor.Designer.cs">
+      <DependentUpon>Form_rs232_monitor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Camera_management.cs" />
+    <Compile Include="Resource\NewPanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Service\auto_run.cs" />
+    <Compile Include="Service\communication.cs" />
+    <Compile Include="Utils\AreaDefect_Measure.cs" />
+    <Compile Include="Utils\Area_Measure.cs" />
+    <Compile Include="Utils\Area_Scratch_Measure.cs" />
+    <Compile Include="Data\AutoSizeFormClass.cs" />
+    <Compile Include="Utils\BarCode_Measure.cs" />
+    <Compile Include="Utils\Calculate_Measure.cs" />
+    <Compile Include="Utils\CameraOperate.cs" />
+    <Compile Include="Utils\ColorArea_Measure.cs" />
+    <Compile Include="Data\Data_Operate.cs" />
+    <Compile Include="Utils\Edge_Measure.cs" />
+    <Compile Include="Data\FileOperate.cs" />
+    <Compile Include="Utils\FitCircle_Measure.cs" />
+    <Compile Include="View\FORM_CONFIGURE\Form_alarm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_alarm.Designer.cs">
+      <DependentUpon>Form_alarm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_view_four.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_view_four.Designer.cs">
+      <DependentUpon>Form_view_four.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_view_one.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_view_one.Designer.cs">
+      <DependentUpon>Form_view_one.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_view_three.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_view_three.Designer.cs">
+      <DependentUpon>Form_view_three.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_view_two.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form_view_two.Designer.cs">
+      <DependentUpon>Form_view_two.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_area.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_area.Designer.cs">
+      <DependentUpon>Form_area.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_barcode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_barcode.Designer.cs">
+      <DependentUpon>Form_barcode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_calculate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_calculate.Designer.cs">
+      <DependentUpon>Form_calculate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_camera.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_camera.Designer.cs">
+      <DependentUpon>Form_camera.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_color.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_color.Designer.cs">
+      <DependentUpon>Form_color.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_configure.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_configure.Designer.cs">
+      <DependentUpon>Form_configure.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_defect.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_defect.Designer.cs">
+      <DependentUpon>Form_defect.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_edge.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_edge.Designer.cs">
+      <DependentUpon>Form_edge.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_ethernet_monitor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_ethernet_monitor.Designer.cs">
+      <DependentUpon>Form_ethernet_monitor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_fitcircle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_fitcircle.Designer.cs">
+      <DependentUpon>Form_fitcircle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_intensity.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_intensity.Designer.cs">
+      <DependentUpon>Form_intensity.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_io.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_io.Designer.cs">
+      <DependentUpon>Form_io.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_io_monitor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_io_monitor.Designer.cs">
+      <DependentUpon>Form_io_monitor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_ocr.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_ocr.Designer.cs">
+      <DependentUpon>Form_ocr.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_pretreatment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_pretreatment.Designer.cs">
+      <DependentUpon>Form_pretreatment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_MAIN\Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_Cam_Configure_Advanced.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_Cam_Configure_Advanced.Designer.cs">
+      <DependentUpon>Form_Cam_Configure_Advanced.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_PRO\Form_copy_pro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_PRO\Form_copy_pro.Designer.cs">
+      <DependentUpon>Form_copy_pro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_PRO\Form_delete_program.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_PRO\Form_delete_program.Designer.cs">
+      <DependentUpon>Form_delete_program.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_level.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_level.designer.cs">
+      <DependentUpon>Form_level.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_PRO\Form_ModifyPro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_PRO\Form_ModifyPro.Designer.cs">
+      <DependentUpon>Form_ModifyPro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_Modify_Passward.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_Modify_Passward.designer.cs">
+      <DependentUpon>Form_Modify_Passward.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_PRO\Form_New_Program.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_PRO\Form_New_Program.Designer.cs">
+      <DependentUpon>Form_New_Program.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_note.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_note.designer.cs">
+      <DependentUpon>Form_note.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_PRO\Form_Pro_manage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_PRO\Form_Pro_manage.Designer.cs">
+      <DependentUpon>Form_Pro_manage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_PRO\Form_pro_select.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_PRO\Form_pro_select.Designer.cs">
+      <DependentUpon>Form_pro_select.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_scale_9_point.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_scale_9_point.Designer.cs">
+      <DependentUpon>Form_scale_9_point.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_scratch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_scratch.Designer.cs">
+      <DependentUpon>Form_scratch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_template.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_SET\Form_template.Designer.cs">
+      <DependentUpon>Form_template.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_variable.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_variable.Designer.cs">
+      <DependentUpon>Form_variable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_verification.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="View\FORM_CONFIGURE\Form_verification.designer.cs">
+      <DependentUpon>Form_verification.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Data\GlobalVariables.cs" />
+    <Compile Include="Utils\Intensity_Measure.cs" />
+    <Compile Include="libs\IOC0640.cs" />
+    <Compile Include="Devices\IO\IOperate.cs" />
+    <Compile Include="Devices\IO\Keyence_PLC.cs" />
+    <Compile Include="Resource\ListViewNF.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Data\Memery_Operate.cs" />
+    <Compile Include="Devices\IO\modbus.cs" />
+    <Compile Include="Utils\OCR_Measure.cs" />
+    <Compile Include="Devices\IO\Omron_Fins.cs" />
+    <Compile Include="Devices\IO\Mitsubishi.cs" />
+    <Compile Include="Utils\Pretreatment_Measure.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Utils\SystemConfigure.cs" />
+    <Compile Include="Utils\TemplateMatch.cs" />
+    <Compile Include="Devices\IO\Yaskawa.cs" />
+    <EmbeddedResource Include="View\FORM_CONFIGURE\Form_ai_train.resx">
+      <DependentUpon>Form_ai_train.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_CONFIGURE\Form_character_model.resx">
+      <DependentUpon>Form_character_model.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_CONFIGURE\Form_licence.resx">
+      <DependentUpon>Form_licence.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_CONFIGURE\Form_offset.resx">
+      <DependentUpon>Form_offset.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_MAIN\Form_set.resx">
+      <DependentUpon>Form_set.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_MAIN\Form_set_win.resx">
+      <DependentUpon>Form_set_win.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_MAIN\Form_view_eight.resx">
+      <DependentUpon>Form_view_eight.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_MAIN\Form_view_nine.resx">
+      <DependentUpon>Form_view_nine.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_MAIN\Form_view_six.resx">
+      <DependentUpon>Form_view_six.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_AI.resx">
+      <DependentUpon>Form_AI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_character.resx">
+      <DependentUpon>Form_character.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_motion.resx">
+      <DependentUpon>Form_motion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_rs232_monitor.resx">
+      <DependentUpon>Form_rs232_monitor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_CONFIGURE\Form_alarm.resx">
+      <DependentUpon>Form_alarm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_MAIN\Form_view_four.resx">
+      <DependentUpon>Form_view_four.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_MAIN\Form_view_one.resx">
+      <DependentUpon>Form_view_one.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_MAIN\Form_view_three.resx">
+      <DependentUpon>Form_view_three.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_MAIN\Form_view_two.resx">
+      <DependentUpon>Form_view_two.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_area.resx">
+      <DependentUpon>Form_area.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_barcode.resx">
+      <DependentUpon>Form_barcode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_calculate.resx">
+      <DependentUpon>Form_calculate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_camera.resx">
+      <DependentUpon>Form_camera.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_color.resx">
+      <DependentUpon>Form_color.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_configure.resx">
+      <DependentUpon>Form_configure.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_defect.resx">
+      <DependentUpon>Form_defect.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_edge.resx">
+      <DependentUpon>Form_edge.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_ethernet_monitor.resx">
+      <DependentUpon>Form_ethernet_monitor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_fitcircle.resx">
+      <DependentUpon>Form_fitcircle.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_intensity.resx">
+      <DependentUpon>Form_intensity.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_io.resx">
+      <DependentUpon>Form_io.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_io_monitor.resx">
+      <DependentUpon>Form_io_monitor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_ocr.resx">
+      <DependentUpon>Form_ocr.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_pretreatment.resx">
+      <DependentUpon>Form_pretreatment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_MAIN\Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_CONFIGURE\Form_Cam_Configure_Advanced.resx">
+      <DependentUpon>Form_Cam_Configure_Advanced.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_PRO\Form_copy_pro.resx">
+      <DependentUpon>Form_copy_pro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_PRO\Form_delete_program.resx">
+      <DependentUpon>Form_delete_program.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_CONFIGURE\Form_level.resx">
+      <DependentUpon>Form_level.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_PRO\Form_ModifyPro.resx">
+      <DependentUpon>Form_ModifyPro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_CONFIGURE\Form_Modify_Passward.resx">
+      <DependentUpon>Form_Modify_Passward.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_PRO\Form_New_Program.resx">
+      <DependentUpon>Form_New_Program.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_CONFIGURE\Form_note.resx">
+      <DependentUpon>Form_note.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_PRO\Form_Pro_manage.resx">
+      <DependentUpon>Form_Pro_manage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_PRO\Form_pro_select.resx">
+      <DependentUpon>Form_pro_select.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_CONFIGURE\Form_scale_9_point.resx">
+      <DependentUpon>Form_scale_9_point.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_scratch.resx">
+      <DependentUpon>Form_scratch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_SET\Form_template.resx">
+      <DependentUpon>Form_template.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_CONFIGURE\Form_variable.resx">
+      <DependentUpon>Form_variable.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="View\FORM_CONFIGURE\Form_verification.resx">
+      <DependentUpon>Form_verification.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="app.manifest" />
+    <None Include="log4net.config">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="packages.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Properties\app.manifest">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>4</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>6</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
